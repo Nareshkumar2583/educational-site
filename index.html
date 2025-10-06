@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EdTech Central - Course List & Advanced Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <header class="page-header">
+    <div class="header-content">
+        <h1>Elevate Your Tech Career: Our Complete Course Catalog</h1>
+        <p>Master in-demand skills with expert-led lessons and test your readiness before you enroll!</p>
+    </div>
+   </header>
+
+    <main class="course-list-container">
+        <div class="container">
+            
+            <div class="course-list-item" data-course-id="html-css">
+                <h3>HTML & CSS Fundamentals</h3>
+                <p class="description">Master the building blocks of web development, from semantic structure to responsive design.</p>
+                <div class="course-info">
+                    <span class="lessons">Lessons: 10</span>
+                    <span class="level">Level: <strong>Beginner</strong></span>
+                </div>
+                <button class="btn btn-list-primary start-quiz-btn">Test Your Knowledge</button>
+            </div>
+
+            <div class="course-list-item" data-course-id="javascript">
+                <h3>JavaScript: Core Concepts</h3>
+                <p class="description">Learn client-side scripting, DOM manipulation, and fundamental programming logic.</p>
+                <div class="course-info">
+                    <span class="lessons">Lessons: 15</span>
+                    <span class="level">Level: <strong>Intermediate</strong></span>
+                </div>
+                <button class="btn btn-list-primary start-quiz-btn">Test Your Knowledge (10 Qs)</button>
+            </div>
+
+            <div class="course-list-item" data-course-id="nodejs">
+                <h3>Node.js & Express API Development</h3>
+                <p class="description">Build robust, scalable backend services and RESTful APIs using Node.js and Express.</p>
+                <div class="course-info">
+                    <span class="lessons">Lessons: 8</span>
+                    <span class="level">Level: <strong>Advanced</strong></span>
+                </div>
+                <button class="btn btn-list-primary start-quiz-btn">Test Your Knowledge</button>
+            </div>
+
+            <div class="course-list-item" data-course-id="react">
+                <h3>Modern React with Hooks & Redux</h3>
+                <p class="description">Dive deep into modern front-end frameworks to create fast, single-page applications.</p>
+                <div class="course-info">
+                    <span class="lessons">Lessons: 20</span>
+                    <span class="level">Level: <strong>Intermediate</strong></span>
+                </div>
+                <button class="btn btn-list-primary start-quiz-btn">Test Your Knowledge</button>
+            </div>
+
+        </div>
+    </main>
+    
+    <div id="quiz-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 id="quiz-title"></h2>
+            
+            <div id="quiz-question-area">
+                </div>
+            
+            <div class="quiz-footer">
+                <p id="quiz-result" class="result-message"></p>
+                <button id="submit-answer-btn" class="btn btn-primary">Submit Answer</button>
+                <button id="next-question-btn" class="btn btn-primary" style="display: none;">Next Question</button>
+                <button id="finish-quiz-btn" class="btn btn-primary" style="display: none;">Close & Enroll</button>
+            </div>
+        </div>
+    </div>
+    <footer id="contact-footer" class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h4>EdTech Central</h4>
+                <p>Learning, Evolved.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon">F</a> 
+                    <a href="#" class="social-icon">T</a>
+                    <a href="#" class="social-icon">L</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Courses</h4>
+                <a href="#courses-section">Development</a>
+                <a href="#">Data Science</a>
+                <a href="#">Design</a>
+                <a href="#">Marketing</a>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <a href="#about-us-section">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Blog</a>
+                <a href="#">Terms & Privacy</a>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <p>Email: support@edtechGO.com</p>
+                <p>Phone: (555) 123-4567</p>
+                <p>Location: Tamilnadu, India</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 EdTech Central. All rights reserved.</p>
+        </div>
+    </footer>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
